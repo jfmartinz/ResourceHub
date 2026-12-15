@@ -1451,6 +1451,19 @@ body::-webkit-scrollbar-thumb:hover {
 
 /* FOOTER STYLES */
 
+html, body {
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+footer, .footerclass {
+  margin-top: auto;
+}
+
 .footerclass a{
   transition:all 0.3s linear;
 }
